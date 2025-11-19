@@ -1,0 +1,27 @@
+body
+.publicacion {
+      border: 1px solid #aaa;
+      padding: 15px;
+      margin: 15px 0;
+      border-radius: 8px;
+      max-width: 400px;
+    }
+
+    .publicacion img {
+      width: 100%;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    .btn-like {
+      background-color: #ff4b4b;
+      border: none;
+      padding: 6px 12px;
+      color: white;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .btn-like:hover {
+      background-color: #b32d2d;
+    }
